@@ -438,7 +438,12 @@ function PapelRotativo() {
     return () => clearInterval(t)
   }, [])
   return (
-    <span className="relative inline-grid overflow-hidden align-bottom">
+    <span className="relative grid justify-items-start overflow-hidden align-bottom sm:inline-grid">
+      {papeis.map((p) => (
+        <span key={p} aria-hidden className="invisible col-start-1 row-start-1 italic">
+          {p}
+        </span>
+      ))}
       <AnimatePresence mode="popLayout" initial={false}>
         <motion.span
           key={papeis[i]}

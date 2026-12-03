@@ -37,3 +37,9 @@ Antes de usar no domínio oficial:
 - A versão final sai com Content-Security-Policy (definida em `vite.config.ts`).
 - Se um dia entrar Google Analytics, Meta Pixel ou formulário, atualizar o aviso de privacidade
   e avaliar a necessidade de um aviso de cookies antes de publicar.
+
+## Autoria
+
+Desenvolvido por [Raphael Muro](https://github.com/RaphaelMuro).
+
+Fotografias e textos: Priscilla Sousa Fotografia. Todos os direitos reservados.

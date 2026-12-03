@@ -2,6 +2,7 @@
   "name": "priscilla-sousa-fotografia",
   "private": true,
   "version": "1.0.0",
+  "author": "Raphael Muro (https://github.com/RaphaelMuro)",
   "type": "module",
   "scripts": {
     "dev": "vite",
